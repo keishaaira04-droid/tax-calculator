@@ -1,0 +1,163 @@
+body {
+    margin: 0;
+    background-color: #eef1f7;
+    font-family: Arial, sans-serif;
+}
+
+/* BIG TITLE */
+
+.topBar {
+    width: 70%;
+    height: 110px;
+    background-color: #1f4fb2;
+    margin: 30px auto 10px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.topBar::before {
+    content: "tax and superannuation calculator";
+    color: white;
+    font-size: 42px;
+    font-weight: bold;
+}
+
+.topBar select {
+    display: none;
+}
+
+/* SUBHEADING */
+
+.subHeading {
+    grid-column: 1 / 4;
+    text-align: center;
+    color: #1f4fb2;
+    font-size: 26px;
+    font-weight: bold;
+    margin: 0 0 20px 0;
+}
+
+/* MAIN */
+
+.main {
+    display: grid;
+    grid-template-columns: 330px 180px 180px;
+    gap: 20px;
+    justify-content: center;
+    align-items: start;
+    margin-top: 10px;
+}
+/* LEFT SIDE */
+
+.leftSection {
+    display: flex;
+    flex-direction: column;
+}
+
+.taxTable {
+    display: grid;
+    grid-template-columns: 230px 80px;
+    gap: 8px;
+}
+
+.taxTable div {
+    background-color: #1f4fb2;
+    color: white;
+    border: 3px solid white;
+    text-align: center;
+    padding: 12px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* INPUTS */
+
+.inputs {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.box {
+    background-color: #1f4fb2;
+    border: 3px solid white;
+    padding: 10px;
+    width: 150px;
+    min-height: 75px;
+    color: white;
+}
+
+.box label {
+    display: block;
+    text-align: center;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.box input {
+    width: 105px;
+    border: none;
+    border-bottom: 3px solid white;
+    background: transparent;
+    color: white;
+    font-size: 18px;
+    outline: none;
+}
+
+.box input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    accent-color: hotpink;
+}
+
+/* BUTTONS */
+
+.buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 5px;
+}
+
+button {
+    width: 115px;
+    padding: 10px;
+    background-color: #1f4fb2;
+    color: white;
+    border: 3px solid white;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* RESULTS */
+
+.results {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.resultBox {
+    background-color: #1f4fb2;
+    border: 3px solid white;
+    width: 145px;
+    min-height: 75px;
+    text-align: center;
+    padding: 10px;
+    color: white;
+}
+
+.resultBox h3 {
+    margin: 0;
+    border-bottom: 3px solid white;
+    padding-bottom: 5px;
+    font-size: 16px;
+}
+
+.resultBox p {
+    margin-top: 10px;
+    font-size: 20px;
+    font-weight: bold;
+}

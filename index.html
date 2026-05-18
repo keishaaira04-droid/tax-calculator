@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tax Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="topBar">
+        <select>
+            <option>English</option>
+        </select>
+
+        <select>
+            <option>Australian tax bracket 2025-2026</option>
+        </select>
+    </div>
+
+    <div class="main">
+
+        <h2 class="subHeading">Australian tax bracket 2025-2026</h2>
+
+        <div class="leftSection">
+            
+            <div class="taxTable">
+                <div class="header">Taxable income (AUD)</div>
+                <div class="header">Tax rate</div>
+
+                <div>$0 to $18,200</div>
+                <div>0%</div>
+
+                <div>$18,201 to $45,000</div>
+                <div>16%</div>
+
+                <div>$45,001 to $135,000</div>
+                <div>30%</div>
+
+                <div>$135,001 to $190,000</div>
+                <div>37%</div>
+
+                <div>$190,001+</div>
+                <div>45%</div>
+            </div>
+        </div>
+
+        <div class="inputs">
+
+            <div class="box">
+                <label>Hourly income</label>
+                <span>$</span>
+                <input type="number" id="hourlyIncome">
+            </div>
+
+            <div class="box">
+                <label>Hours worked per week</label>
+                <input type="number" id="hoursWorked">
+            </div>
+
+            <div class="box">
+                <label>Weeks worked this year</label>
+                <input type="number" id="weeksWorked">
+            </div>
+
+            <div class="box">
+                <label>Extra income</label>
+                <span>$</span>
+                <input type="number" id="extraIncome" value="0">
+            </div>
+
+            <div class="box">
+                <label>Superannuation rate (%)</label>
+                <input type="number" id="superRate" value="12">
+            </div>
+
+            <div class="box">
+                <label>Do you have expenses to claim?</label>
+                <input type="checkbox" id="hasExpenses">
+                <span>$</span>
+                <input type="number" id="expenses" value="0">
+            </div>
+
+            <div class="buttons">
+                <button onclick="calculateTax()">Calculate</button>
+                <button onclick="resetCalculator()">Reset</button>
+            </div>
+
+        </div>
+
+        <div class="results">
+
+            <div class="resultBox">
+                <h3>Gross pay</h3>
+                <p>$<span id="grossPay">0.00</span></p>
+            </div>
+
+            <div class="resultBox">
+                <h3>Tax deducted</h3>
+                <p>$<span id="taxDeducted">0.00</span></p>
+            </div>
+
+            <div class="resultBox">
+                <h3>Superannuation</h3>
+                <p>$<span id="superAmount">0.00</span></p>
+            </div>
+
+            <div class="resultBox">
+                <h3>Net pay</h3>
+                <p>$<span id="netPay">0.00</span></p>
+            </div>
+
+            <div class="resultBox">
+                <h3>Tax returns</h3>
+                <p>$<span id="taxReturn">0.00</span></p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
